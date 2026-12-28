@@ -13,13 +13,13 @@ Some super useful redirect response macros to simplify your Laravel application.
 ## Requirements
 
 * PHP `^8.2`
-* Laravel `^11.0` / `^12.0` / `^13.0`
+* Laravel `^12.0` / `^13.0`
 
 The package supports actively supported Laravel releases as per the official [Laravel Support Policy](https://laravel.com/docs/master/releases#support-policy).
 
 ### Legacy Support
 
-For legacy PHP / Laravel support, use package version [`2.1.0`](https://github.com/f9webltd/laravel-redirect-response-macros/tree/2.1.0)
+For legacy PHP / Laravel support, use package versions [`2.1.0`](https://github.com/f9webltd/laravel-redirect-response-macros/tree/2.1.0) or [`3.0.0`](https://github.com/f9webltd/laravel-redirect-response-macros/tree/3.0.0)
 
 ## Installation
 
